@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Storage test">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Storage test</title>
+<style>
+body{font:17px/1.45 -apple-system,system-ui,sans-serif;margin:0;padding:16px;padding-top:max(16px,env(safe-area-inset-top));background:#f3f5f8;color:#14213d}
+.c{background:#fff;border-radius:12px;padding:14px;margin-bottom:12px}
+h1{font-size:21px;margin:0 0 10px}h2{font-size:17px;margin:0 0 8px}
+button{display:block;width:100%;font:inherit;padding:13px;margin-top:8px;border:0;border-radius:10px;background:#14213d;color:#fff}
+button.l{background:#e3e8f0;color:#14213d}
+.ok{color:#146c2e;font-weight:600}.bad{color:#b00020;font-weight:600}
+table{width:100%;border-collapse:collapse}td{padding:3px 0;vertical-align:top}td+td{text-align:right;word-break:break-all}
+ul{padding-left:18px;margin:6px 0}small{color:#5a6478}
+</style>
+</head>
+<body>
+<h1>Storage test (dummy data)</h1>
+<div class="c"><small>Not connected to your Sheet. Do not type any real name, amount, code or PIN here.</small></div>
+<div id="msg"></div>
+<div class="c"><h2>1. Device activation</h2><div id="act">Checking...</div></div>
+<div class="c"><h2>2. Offline payments</h2><div id="pay">Checking...</div><button id="add">Add a dummy payment</button></div>
+<div class="c"><h2>3. Diagnostics</h2><div id="diag"></div><button class="l" id="copy">Copy report</button></div>
+<div class="c"><button class="l" id="wipe">Erase test data</button></div>
+<script src="app.js"></script>
+</body>
+</html>
